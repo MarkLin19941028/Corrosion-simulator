@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
-  "built_at_utc": "2026-11-28T17:43:42.150266+00:00",
+  "built_at_utc": "2026-11-29T18:54:48.481676+00:00",
   "raw_fingerprint": {
     "raw_dir": "/Users/mark/Documents/python/Corrosion simulator/data/raw",
-    "combined_sha256": "197651bacd017527dabc17ad55d751074c2348477f4bb5f0a67cd317c278803a",
+    "combined_sha256": "d06915921a74f58decf41c245e0bf3aed1e365f1390bc8310d99cdd1bdffe356",
     "file_count": 3,
     "files": {
       "material_properties.csv": {
@@ -11,24 +11,24 @@
         "size_bytes": 2410
       },
       "ml_training_dataset.csv": {
-        "sha256": "462518621f3f62101c387c4003094c87ba6212a9eaf59a8f74170f6c4f253569",
-        "size_bytes": 26969773
+        "sha256": "5a58513b94180c8b917330b24b8a7135823fa6bafde9813ad4ae9b698ca19ad1",
+        "size_bytes": 27150713
       },
       "solution_properties.csv": {
-        "sha256": "dc44dd5a371b5ce04a30b6eab24156e9eb6e508d21f7e1dc30993ac3f18b872c",
-        "size_bytes": 1139079
+        "sha256": "e18055538dab791b8802dae4fc50ca95b5f74613f3501829254eedf741392b73",
+        "size_bytes": 1143438
       }
     }
   },
   "filter_to_core_metals": false,
   "supplement_missing_core_metals": false,
-  "n_records": 4820,
-  "n_complete_pairs": 4820,
-  "n_partial_records": 3585,
+  "n_records": 4822,
+  "n_complete_pairs": 4822,
+  "n_partial_records": 3646,
   "n_derived_icorr_cr": 181,
   "n_derived_icorr_rp": 169,
-  "n_rejected": 334,
-  "n_solutions": 1986,
+  "n_rejected": 335,
+  "n_solutions": 1993,
   "n_materials": 22,
   "available_metals": [
     "Cu",
@@ -89,8 +89,8 @@
     "Co": 257,
     "Ni": 140,
     "Mg": 115,
+    "Mo": 112,
     "Zn": 110,
-    "Mo": 110,
     "Cr": 91,
     "TiN": 57,
     "Ta": 54,
@@ -117,8 +117,8 @@
     "random_forest": {
       "path": "models/random_forest.joblib",
       "target_training_counts": {
-        "Ecorr_V_SHE": 7045,
-        "log10_icorr_uA_cm2": 6180,
+        "Ecorr_V_SHE": 7057,
+        "log10_icorr_uA_cm2": 6233,
         "beta_a_mV_dec": 2088,
         "beta_c_mV_dec": 2101
       },
@@ -127,8 +127,8 @@
     "hist_gradient_boosting": {
       "path": "models/hist_gradient_boosting.joblib",
       "target_training_counts": {
-        "Ecorr_V_SHE": 7045,
-        "log10_icorr_uA_cm2": 6180,
+        "Ecorr_V_SHE": 7057,
+        "log10_icorr_uA_cm2": 6233,
         "beta_a_mV_dec": 2088,
         "beta_c_mV_dec": 2101
       },
@@ -137,8 +137,8 @@
     "rf_gp_ensemble": {
       "path": "models/rf_gp_ensemble.joblib",
       "target_training_counts": {
-        "Ecorr_V_SHE": 7045,
-        "log10_icorr_uA_cm2": 6180,
+        "Ecorr_V_SHE": 7057,
+        "log10_icorr_uA_cm2": 6233,
         "beta_a_mV_dec": 2088,
         "beta_c_mV_dec": 2101
       },
@@ -146,6 +146,6 @@
     }
   },
   "warnings": [
-    "Quarantined 334 invalid/incomplete raw record(s) to rejected_rows.csv."
+    "Quarantined 335 invalid/incomplete raw record(s) to rejected_rows.csv."
   ]
 }
