@@ -9,6 +9,6 @@ Ru,Ruthenium,Ru,metal,12.37,101.07,3,33.69,0.455,2333.85,2.2,4.71,RuO2,high,0.8,
 Ta,Tantalum,Ta,barrier,16.69,180.948,5,36.19,-0.75,3016.85,1.5,4.25,Ta2O5,high,0.9,0.0,14.0,BCC,57.5,1.31e-05,Ta2O5,,Ta; Al; Cu; Ti; Co; Mo; Mn
 TaN,Tantalum Nitride,TaN,barrier,14.3,194.95,5,38.99,0.1,3090.0,1.5,4.4,Ta2O5,high,0.9,1.0,13.0,NaCl-type,8.0,0.000135,Ta2O5,,Ta; TaN
 Ti,Titanium,Ti,metal,4.51,47.867,4,11.967,-1.63,1667.85,1.54,4.33,TiO2,high,0.9,1.5,13.5,HCP,21.9,4.2e-05,"TiO2, Ti(OH)4",,Al; Co; Cu; Mo; Ru; Ta; Ti; Mn; TiN; W
-TiN,Titanium Nitride,TiN,barrier,5.22,61.87,3,20.62,0.15,2930.0,1.54,4.5,TiO2,high,0.85,2.0,12.0,NaCl-type,19.2,2.5e-05,TiO2,,Ti; TiN; Co
-W,Tungsten,W,metal,19.25,183.84,6,30.64,-0.09,3421.85,2.36,4.55,WO3,high,0.7,0.0,4.0,BCC,173.0,5.28e-06,"WO3, WO4^2-",,Co; Mn; Mo; W; Cu; Al; Ti; Ru; Ta
+TiN,Titanium Nitride,TiN,barrier,5.22,61.87,3,20.62,0.15,2930.0,1.54,4.5,TiO2,high,0.85,2.0,12.0,NaCl-type,19.2,2.5e-05,TiO2,,Ti; TiN; Mo; Co
+W,Tungsten,W,metal,19.25,183.84,6,30.64,-0.09,3421.85,2.36,4.55,WO3,high,0.7,0.0,4.0,BCC,173.0,5.28e-06,"WO3, WO4^2-",,Co; Mn; Mo; W; Cu; Al; Ti; Ru; Ta; TiN
 WN,Tungsten Nitride,WN,barrier,17.7,197.85,6,32.98,0.05,2200.0,2.36,4.6,WO3,medium,0.7,0.0,5.0,Hexagonal / NaCl-type,15.0,0.0002,"WO3, WO4^2-, NH4+",,Al
